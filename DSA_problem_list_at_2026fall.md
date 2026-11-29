@@ -16,11 +16,11 @@ https://github.com/GMyhf/2026fall-cs201/blob/main/DSA_problem_list_at_2026fall.m
 | ---------- | ------------------------------ | ------------------------------------ | ---- | ------------------------------------------------ |
 |  |       |       | Medium |          |
 
-| 1206 | 3093.最长公共后缀查询 | Trie   | Tough | https://leetcode.cn/problems/longest-common-suffix-queries/          |
+| 1206 | 3093.最长公共后缀查询 | Trie   | Tough | https://leetcode.cn/problems/longest-common-suffix-queries | 
 | 1205 | 24686:树的重量    | lazy tag, Segment Tree, Fenwick/Binary Indexed Tree  | Tough | http://cs101.openjudge.cn/practice/24686/          |
 | 1204 | P3403 跳楼机      | 同余最短路   | 蓝色 提高+/省选 | https://www.luogu.com.cn/problem/P3403          |
-| 1203 | M1871.跳跃游戏 VII      | dp+sliding window | Medium | https://leetcode.cn/problems/jump-game-vii/          |
-| 1202 | P2515 [HAOI2010] 软件安装  | SCC, tree DP   | 蓝色 提高+/省选- | https://www.luogu.com.cn/problem/P2515          |
+| 1203 | M1871.跳跃游戏 VII      | dp+sliding window | Medium | https://leetcode.cn/problems/jump-game-vii/         |
+| 1202 | P2515 [HAOI2010] 软件安装  | SCC, tree DP   | 蓝色 提高+/省选- | https://www.luogu.com.cn/problem/P2515    |
 | 1201 | 1850H. The Third Letter  | dfs and similar, dsu, graphs, greedy  | 1700 | https://codeforces.com/contest/1850/problem/H          |
 | 1130 | 30901:第67个异或问题     | math, hash table, trie, bitmask  | Tough | http://cs101.openjudge.cn/practice/30901/          |
 | 1129 | P6192 【模板】最小斯坦纳树  | 状态压缩DP, Dijkstra  | 紫色 省选/NOI-   | https://www.luogu.com.cn/problem/P6192 |
