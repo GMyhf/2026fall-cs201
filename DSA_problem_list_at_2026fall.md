@@ -1,5 +1,5 @@
 ## 2026fall 数算（DS Algo）每日选作
-*Updated 2026-11-27 22:11 GMT+8*  *Compiled by Hongfei Yan (2026 Fall)*  
+*Updated 2026-11-29 22:11 GMT+8*  *Compiled by Hongfei Yan (2026 Fall)*  
 https://github.com/GMyhf/2026fall-cs201/blob/main/DSA_problem_list_at_2026fall.md
 
 题解，https://fuynaloft.github.io/sol101/ ✅
@@ -15,6 +15,16 @@ https://github.com/GMyhf/2026fall-cs201/blob/main/DSA_problem_list_at_2026fall.m
 | 日期       | 问题编号与名称                 | 标签                                 | 难度 | 链接                                             |
 | ---------- | ------------------------------ | ------------------------------------ | ---- | ------------------------------------------------ |
 |  |       |       | Medium |          |
+
+| 1206 | 3093.最长公共后缀查询 | Trie   | Tough | https://leetcode.cn/problems/longest-common-suffix-queries/          |
+| 1205 | 24686:树的重量    | lazy tag, Segment Tree, Fenwick/Binary Indexed Tree  | Tough | http://cs101.openjudge.cn/practice/24686/          |
+| 1204 | P3403 跳楼机      | 同余最短路   | 蓝色 提高+/省选 | https://www.luogu.com.cn/problem/P3403          |
+| 1203 | M1871.跳跃游戏 VII      | dp+sliding window | Medium | https://leetcode.cn/problems/jump-game-vii/          |
+| 1202 | P2515 [HAOI2010] 软件安装  | SCC, tree DP   | 蓝色 提高+/省选- | https://www.luogu.com.cn/problem/P2515          |
+| 1201 | 1850H. The Third Letter  | dfs and similar, dsu, graphs, greedy  | 1700 | https://codeforces.com/contest/1850/problem/H          |
+| 1130 | 30901:第67个异或问题     | math, hash table, trie, bitmask  | Tough | http://cs101.openjudge.cn/practice/30901/          |
+| 1129 | P6192 【模板】最小斯坦纳树  | 状态压缩DP, Dijkstra  | 紫色 省选/NOI-   | https://www.luogu.com.cn/problem/P6192 |
+| 1128 | 30313: 0-W 最小生成树    | 补图连通块 + 缩点 Kruskal       | Tough | http://cs101.openjudge.cn/practice/T30313 |
 | 1127 | 30868:upstairs     | 同余最短路       | Tough | http://cs101.openjudge.cn/practice/30868          |
 | 1126 | M1882. 使用服务器处理任务      | heap       | Medium | https://leetcode.cn/problems/process-tasks-using-servers/          |
 | 1125 | M02524:宗教信仰      | dsu      | Medium | http://cs101.openjudge.cn/pctbook/M02524/         |
