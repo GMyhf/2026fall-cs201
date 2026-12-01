@@ -60,7 +60,7 @@
 | 6.3 | 数字去重 | 2020 | Easy | 集合去重 + 流式读写 | $O(n)$ | **1.00s / 1s**† |
 
 \* 1000007 在 jensen 上的时限是 10s CPU；上游原题 1s，Python 超时，考场上建议用 C++。  
-† cs101 题库与 jensen 上都没有这 4 题的数据，耗时是在 jensen 上跑自造最大规模数据（含构造的最坏情况）测得；这 4 题在 OpenJudge 练习赛上均已 AC，见 1.5 节。
+† 这 4 题原先在 cs101 题库与 jensen 上都没有数据，耗时是在 jensen 上跑自造最大规模数据（含构造的最坏情况）测得；2026-12-02 已补数据并发布为 cs101 practice/31844–31847（jensen 私有题 1000012–1000015），参考解均 AC。
 
 **加粗**的两题在 Python 下接近时限：31808 与 31807 考场上建议直接写 C++，或者至少用文中优化过的写法。
 
@@ -831,7 +831,7 @@ main()
 
 ## 4.4 括号替换（2021 期末 A · Medium）
 
-<http://dsa.openjudge.cn/2026practicer/21A/>（cs101 题库中暂无此题）
+<http://cs101.openjudge.cn/practice/31844/> · 练习赛：<http://dsa.openjudge.cn/2026practicer/21A/>
 
 **题意**：串中有 `<>{}[]()` 四种括号，每次操作可以把一个左括号换成另一种左括号，或者把一个右括号换成另一种右括号。问至少换几次才能变成合法括号序列，不可能则输出 `Impossible`。$|S|\le10^6$。
 
@@ -866,7 +866,7 @@ main()
 
 ## 4.5 树上求和（2021 期末 C · Medium）
 
-<http://dsa.openjudge.cn/2026practicer/21C/>（cs101 题库中暂无此题）
+<http://cs101.openjudge.cn/practice/31846/> · 练习赛：<http://dsa.openjudge.cn/2026practicer/21C/>
 
 **题意**：多组数据，每组给一个整数 $I$ 和一棵用 LISP S-表达式表示的二叉树（`()` 是空树，`(v L R)` 是非空树），问是否存在一条从根到**叶子**的路径，路径和为 $I$。表达式可能跨多行、含多余空格，单棵树最多 $5\times10^4$ 个结点。时限 1s，内存 **64MB**。
 
@@ -1283,7 +1283,7 @@ main()
 
 ## 5.8 魔塔（2021 期末 E · Tough）
 
-<http://dsa.openjudge.cn/2026practicer/21E/>（cs101 题库中暂无此题）
+<http://cs101.openjudge.cn/practice/31847/> · 练习赛：<http://dsa.openjudge.cn/2026practicer/21E/>
 
 **题意**：$n\le200$ 个点、$m\le5\times10^4$ 条边的无向连通图（可能有重边）。每条边有守卫，防御力 $v$、攻击力 $w$；要通过这条边，需要自己的攻击力 $a\ge v$ 且防御力 $b\ge w$。每点攻击力花 $A$，每点防御力花 $B$。求走遍所有点的最小花费 $Aa+Bb$。
 
@@ -1448,7 +1448,7 @@ main()
 
 ## 6.3 数字去重（2020 期末 A · Easy）
 
-<http://dsa.openjudge.cn/2026practicer/20A/>（cs101 题库中暂无此题）
+<http://cs101.openjudge.cn/practice/31845/> · 练习赛：<http://dsa.openjudge.cn/2026practicer/20A/>
 
 **题意**：多组数据，每组 $n\le10^6$ 个数，去掉重复的，只保留第一次出现的，按原顺序输出。内存 **128MB**。
 
