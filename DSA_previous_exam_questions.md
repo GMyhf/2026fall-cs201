@@ -1,6 +1,6 @@
 # DSA Previous exam questions历年机考题
 
-*Updated 2026-11-23 12:40 GMT+8*  
+*Updated 2026-12-01 16:18 GMT+8*  
  *Compiled by Hongfei Yan (2026 Fall)*  
 
 
@@ -172,4 +172,82 @@ http://cs101.openjudge.cn/practice/31811/
 ## 31812:平衡二叉树
 
 http://cs101.openjudge.cn/practice/31812/
+
+
+
+# cs201 2021 Final Exam
+
+http://dsa.openjudge.cn/2021final/
+
+## 01035:拼写检查
+
+http://cs101.openjudge.cn/practice/01035/
+
+## 01182:食物链
+
+http://cs101.openjudge.cn/practice/01182/
+
+
+
+> 无法提交的题目，我重新构造了测试数据
+>
+> 1:括号替换	全局题号23512
+>
+> http://dsa.openjudge.cn/2021final/1/
+>
+> 3:树上求和	全局题号23513
+>
+> http://dsa.openjudge.cn/2021final/3/
+>
+> 5:魔塔	全局题号23516
+>
+> http://dsa.openjudge.cn/2021final/5/
+
+
+
+## 31844:括号替换
+
+http://cs101.openjudge.cn/practice/31844/
+
+## 31846:树上求和
+
+http://cs101.openjudge.cn/practice/31846/
+
+## 31847:魔塔
+
+http://cs101.openjudge.cn/practice/31847/
+
+
+
+# cs201 2020 Final Exam
+
+http://dsa.openjudge.cn/2020final/
+
+## 03702:距离排序
+
+http://cs101.openjudge.cn/practice/03702/
+
+## 21509:序列的中位数
+
+http://cs101.openjudge.cn/practice/21509/
+
+## 05442:兔子与星空
+
+http://cs101.openjudge.cn/practice/05442/
+
+## 21515:电话线路
+
+http://cs101.openjudge.cn/practice/21515/
+
+
+
+> 无法提交的题目，我重新构造了测试数据
+>
+> 1:数字去重	全局题号21507
+>
+> http://dsa.openjudge.cn/2020final/1/
+
+## 31845:数字去重
+
+http://cs101.openjudge.cn/practice/31845/
 
