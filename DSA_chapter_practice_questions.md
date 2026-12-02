@@ -1,6 +1,6 @@
 # DSA chapter practice questions 章节练习题
 
-*Updated 2026-12-02 16:30 GMT+8*  
+*Updated 2026-12-02 17:10 GMT+8*  
  *Compiled by Hongfei Yan (2026 Fall)*  
 
 
@@ -39,17 +39,17 @@ http://cs101.openjudge.cn/practice/05444/
 http://cs101.openjudge.cn/practice/03882/
 
 
-> cs101 上没有对应题目
+> 无法提交的题目，我重新构造了测试数据
 >
 > A:滑动窗口	全局题号3866
 >
 > http://dsa.openjudge.cn/2026chapter3/A/
 
-cs101 题库没有这道题（03866 在 cs101 是另一道题 Red and Black）。原题页面没有给输入输出格式和样例，按 POJ 2823 补全后加在 jensen 平台。
+原题页面没有给输入输出格式和样例，按 POJ 2823 补全，发布为 cs101 practice/31848（jensen 私有题 1000016）。
 
-## 1000016: 滑动窗口
+## 31848:滑动窗口
 
-https://jensen.zhengmao.ltd/private/1000016/
+http://cs101.openjudge.cn/practice/31848/
 
 
 
@@ -102,17 +102,17 @@ http://cs101.openjudge.cn/practice/01703/
 http://cs101.openjudge.cn/practice/02524/
 
 
-> cs101 上没有对应题目
+> 无法提交的题目，我重新构造了测试数据
 >
 > A:树的转换	全局题号6308
 >
 > http://dsa.openjudge.cn/2026dsachapter6/A/
 
-cs101 上的 04081 是单组输入版（输出不带 Tree t:）；本题是多组输入、以 # 结束的版本，加在 jensen 平台。单组版：http://cs101.openjudge.cn/practice/04081/
+cs101 上的 04081 是单组输入版（输出不带 Tree t:）；本题是多组输入、以 # 结束的版本，发布为 cs101 practice/31849（jensen 私有题 1000017）。单组版：http://cs101.openjudge.cn/practice/04081/
 
-## 1000017: 树的转换
+## 31849:树的转换
 
-https://jensen.zhengmao.ltd/private/1000017/
+http://cs101.openjudge.cn/practice/31849/
 
 
 
