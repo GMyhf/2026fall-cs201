@@ -20,8 +20,8 @@ https://github.com/GMyhf/2026fall-cs201/blob/main/DSA_problem_list_at_2026fall.m
 | 1211 | M04135:月度开销  | binary search     | Medium | http://cs101.openjudge.cn/pctbook/M04135          |
 | 1210 | 02406：字符串乘方    | KMP      | Medium | http://cs101.openjudge.cn/practice/02406/           |
 | 1209 | 21515：电话线路      | dijkstra, binary search       | Tough | http://cs101.openjudge.cn/practice/21515/           |
-| 1208 | 17975: 用二次探查法建立散列表  | Medium | http://cs101.openjudge.cn/practice/17975/          |
-| 1207 | 17968: 整型关键字的散列映射    | Easy  | http://cs101.openjudge.cn/practice/17968/          |
+| 1208 | 17975: 用二次探查法建立散列表  | hash | Medium | http://cs101.openjudge.cn/practice/17975/          |
+| 1207 | 17968: 整型关键字的散列映射    | hash | Easy  | http://cs101.openjudge.cn/practice/17968/          |
 | 1206 | 3093.最长公共后缀查询 | Trie   | Tough | https://leetcode.cn/problems/longest-common-suffix-queries | 
 | 1205 | 24686:树的重量    | lazy tag, Segment Tree, Fenwick/Binary Indexed Tree  | Tough | http://cs101.openjudge.cn/practice/24686/   |
 | 1204 | P3403 跳楼机      | 同余最短路   | 蓝色 提高+/省选 | https://www.luogu.com.cn/problem/P3403          |
