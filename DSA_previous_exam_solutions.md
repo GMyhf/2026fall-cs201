@@ -1,6 +1,6 @@
 # 历年机考题习题课讲义（2020–2025 期末）
 
-*Updated 2026-12-01 GMT+8*  
+*Updated 2026-12-08 GMT+8*  
 *Compiled by Hongfei Yan (2026 Fall)*  
 *题目清单：[DSA_previous_exam_questions.md](DSA_previous_exam_questions.md)；六年 30 题汇总练习赛：<http://dsa.openjudge.cn/2026practicer/>*
 
@@ -1280,6 +1280,62 @@ def main():
 
 main()
 ```
+
+
+
+《挑战程序设计竞赛（第2版）》的2.4.4并查集，也有讲到。
+
+```python
+# 并查集，https://zhuanlan.zhihu.com/p/93647900/
+'''
+我们设[0,n)区间表示同类，[n,2*n)区间表示x吃的动物，[2*n,3*n)表示吃x的动物。
+
+如果是关系1：
+　　将y和x合并。将y吃的与x吃的合并。将吃y的和吃x的合并。
+如果是关系2：
+　　将y和x吃的合并。将吃y的与x合并。将y吃的与吃x的合并。
+原文链接：https://blog.csdn.net/qq_34594236/article/details/72587829
+'''
+# p = [0]*150001
+
+def find(x):	# 并查集查询
+    if p[x] == x:
+        return x
+    else:
+        p[x] = find(p[x])	# 父节点设为根节点。目的是路径压缩。
+        return p[x]
+
+n,k = map(int, input().split())
+
+p = [0]*(3*n + 1)
+for i in range(3*n+1):	#并查集初始化
+    p[i] = i
+
+ans = 0
+for _ in range(k):
+    a,x,y = map(int, input().split())
+    if x>n or y>n:
+        ans += 1; continue
+    
+    if a==1:
+        if find(x+n)==find(y) or find(y+n)==find(x):
+            ans += 1; continue
+        
+        # 合并
+        p[find(x)] = find(y)				
+        p[find(x+n)] = find(y+n)
+        p[find(x+2*n)] = find(y+2*n)
+    else:
+        if find(x)==find(y) or find(y+n)==find(x):
+            ans += 1; continue
+        p[find(x+n)] = find(y)
+        p[find(y+2*n)] = find(x)
+        p[find(x+2*n)] = find(y+n)
+
+print(ans)
+```
+
+
 
 ## 5.8 魔塔（2021 期末 E · Tough）
 
