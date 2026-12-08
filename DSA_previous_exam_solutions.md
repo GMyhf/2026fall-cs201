@@ -4,6 +4,8 @@
 *Compiled by Hongfei Yan (2026 Fall)*  
 *题目清单：[DSA_previous_exam_questions.md](DSA_previous_exam_questions.md)；六年 30 题汇总练习赛：<http://dsa.openjudge.cn/2026practicer/>*
 
+> 2026/12/06: Qwen4 编程能力评测：数据结构与算法题，https://infomall.zhengmao.ltd/qwen4-eval/
+>
 > 本讲义覆盖 2020–2025 六次期末机考的全部 30 个题位、28 道不同的题（31202 在 2023、2025 各考一次，21509 在 2020、2024 各考一次），给出思路、易错点和**完整可提交的 Python 代码**。
 >
 > **代码都已验证**：① 题面样例全部通过；② 22 道题用小数据与暴力解法随机对拍各 150–300 组；③ 在 jensen 上用 `cs101.openjudge.cn` 仓库里的测试数据跑过，24 道题 747 个测试点全部通过；④ **全部 30 个题位都在 OpenJudge 练习赛 [2026practicer](http://dsa.openjudge.cn/2026practicer/) 上以 Python3 提交 AC**（见 1.5 节）。下文「实测」指 jensen 上 Python 3.9 单个测试点的最长耗时。
@@ -769,11 +771,93 @@ def main():
 main()
 ```
 
+
+
+```python
+def build_preorder(inorder, postorder):
+    if not inorder or not postorder:
+        return []
+
+    root = postorder[-1]  # 后序遍历的最后一个节点是根节点
+    root_index = inorder.index(root)  # 在中序遍历中找到根节点
+
+    # 递归构造左子树和右子树的前序遍历
+    left_preorder = build_preorder(inorder[:root_index], postorder[:root_index])
+    right_preorder = build_preorder(inorder[root_index + 1:], postorder[root_index:-1])
+
+    return [root] + left_preorder + right_preorder 
+
+
+inorder = list(map(int, input().split())) 
+postorder = list(map(int, input().split()))  
+preorder = build_preorder(inorder, postorder)
+print(*preorder)
+```
+
+
+
 ## 4.3 31812：平衡二叉树（2022 期末 5 · Tough）
 
 <http://cs101.openjudge.cn/practice/31812/>
 
 **题意**：结点的不平衡值 = 左右子树大小之差的绝对值。删除一个叶子，使剩余树的不平衡值之和最小。$n\le5\times10^4$。
+
+> 思路
+>
+> 1. 先算出每个结点的子树大小 sz，以及原树的不平衡值之和 base。  
+>
+> 2. 删掉叶子 v 后，v 的每个祖先 u 都少了一个结点，而且少在 v 所在的那一侧。所以 u 的不平衡值只变化 ±1：     
+>
+>    - v 那一侧的子树严格更大：差值减 1，记 −1；     
+>
+>    - 两侧相等或 v 那一侧更小：差值加 1，记 +1。  
+>
+>3. 其他结点的不平衡值不变，被删的叶子本身贡献是 0。  
+>
+> 4. 从根往下累加每条路径上的 ±1，到达叶子时就得到删掉它的总变化量。答案是 base + 所有叶子中最小的变化量。
+>
+>  用 BFS 序代替递归，避免在 5 万层的链上爆栈。时间复杂度 O(n)。   
+>
+> ```python
+> import sys
+> def main():
+>   d = sys.stdin.buffer.read().split()
+>   n = int(d[0])
+>   ch = [[] for _ in range(n + 1)]
+>   for i in range(n - 1):
+>       ch[int(d[1 + 2*i])].append(int(d[2 + 2*i]))
+>   order = [1]                    # BFS 序，避免递归爆栈
+>   for u in order:
+>       order.extend(ch[u])
+>   sz = [1] * (n + 1)
+>   for u in reversed(order):
+>       for c in ch[u]:
+>           sz[u] += sz[c]
+>   base = 0
+>   delta = [0] * (n + 1)          # 根到该点路径上（不含自身）的变化量之和
+>   best = None
+>   for u in order:
+>       c = ch[u]
+>       if not c:                  # 叶子
+>           if best is None or delta[u] < best:
+>               best = delta[u]
+>           continue
+>       a = sz[c[0]]
+>       b = sz[c[1]] if len(c) == 2 else 0
+>       base += abs(a - b)
+>       delta[c[0]] = delta[u] + (-1 if a > b else 1)
+>       if len(c) == 2:
+>           delta[c[1]] = delta[u] + (-1 if b > a else 1)
+> 
+>       print(delta)
+>   print(base + best)
+> main()
+> ```
+>
+> 样例验证：原树的不平衡值是 3（结点 1）+ 3（结点 3）+ 0（结点 4）= 6。删掉叶子 5 时，沿路径的变化是：结点 4 两侧相等，+1；结点 3 这一侧更大，−1；结点 1  这一侧更大，−1。合计 −1，所以答案是 6 − 1 = 
+>
+> 5。
+>
 
 **思路**：删叶子 $v$ 只会影响 $v$ 的**祖先**：每个祖先 $u$ 在 $v$ 那一侧的子树大小减 1。设该侧大小为 $s$、另一侧为 $o$：
 
