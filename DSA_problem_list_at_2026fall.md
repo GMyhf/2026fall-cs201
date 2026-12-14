@@ -1,5 +1,5 @@
 ## 2026fall 数算（DS Algo）每日选作
-*Updated 2026-12-04 22:11 GMT+8*  *Compiled by Hongfei Yan (2026 Fall)*  
+*Updated 2026-12-15 07:07 GMT+8*  *Compiled by Hongfei Yan (2026 Fall)*  
 https://github.com/GMyhf/2026fall-cs201/blob/main/DSA_problem_list_at_2026fall.md
 
 题解，https://fuynaloft.github.io/sol101/ ✅
@@ -14,7 +14,8 @@ https://github.com/GMyhf/2026fall-cs201/blob/main/DSA_problem_list_at_2026fall.m
 
 | 日期       | 问题编号与名称                 | 标签                                 | 难度 | 链接                                             |
 | ---------- | ------------------------------ | ------------------------------------ | ---- | ------------------------------------------------ |
-| 12 |       |       | Medium |          |
+| 1215 | 28749: Top2招生工作      | 图论，线性同余方程组    | Tough | http://cs101.openjudge.cn/practice/28749/          |
+| 1214 | 3464.正方形上的点之间的最大距离  | geometry, binary search       | Tough | https://leetcode.cn/problems/maximize-the-distance-between-points-on-a-square/
 | 1213 | 1202.交换字符串中的元素   | dsu      | Medium | https://leetcode.cn/problems/smallest-string-with-swaps/    |
 | 1212 | 04102: 宠物小精灵之收服      | dp      | Tough |  http://cs101.openjudge.cn/practice/04102        |
 | 1211 | M04135:月度开销  | binary search     | Medium | http://cs101.openjudge.cn/pctbook/M04135          |
